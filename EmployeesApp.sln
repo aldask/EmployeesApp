@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseSchema", "UVS\DatabaseSchema\DatabaseSchema.csproj", "{36756C1B-1C6B-EF81-DDAB-6EFB8E64B962}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeesApp", "UVS\UvsTask\Employee\EmployeesApp.csproj", "{70673A14-B8CD-01EC-F577-930638861588}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{36756C1B-1C6B-EF81-DDAB-6EFB8E64B962}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36756C1B-1C6B-EF81-DDAB-6EFB8E64B962}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36756C1B-1C6B-EF81-DDAB-6EFB8E64B962}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36756C1B-1C6B-EF81-DDAB-6EFB8E64B962}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70673A14-B8CD-01EC-F577-930638861588}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70673A14-B8CD-01EC-F577-930638861588}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70673A14-B8CD-01EC-F577-930638861588}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70673A14-B8CD-01EC-F577-930638861588}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B49E9781-C778-46EA-9E2B-2DEEDB48896E}
+	EndGlobalSection
+EndGlobal
